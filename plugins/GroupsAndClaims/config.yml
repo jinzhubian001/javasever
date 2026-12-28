@@ -1,0 +1,61 @@
+# Configuration file for the GroupsAndClaims plugin
+# Run /g reload after editing. Chat text lives in messages.yml.
+
+# Group settings
+group:
+  starting-claims: 10  # Initial number of available chunk claims a group starts with
+  claim-growth-per-week: 2  # Number of additional chunk claims a group gains per week
+  max-locks-per-chunk: 25  # Maximum Locks per chunk, per group
+  inactivity-days: 30  # Days offline before a member is removed. If the leader is inactive, leadership passes to the most recently active moderator (or member). A group is deleted only when everyone is inactive. 0 = never.
+
+  name:
+    min-length: 3  # Minimum character length for group names
+    max-length: 20  # Maximum character length for group names
+    # Group names may only use letters, numbers and underscores. Names are not case-sensitive (Wolves = wolves).
+    blacklist:  # List of forbidden group names (case-insensitive)
+      - admin
+      - mod
+      - owner
+      - staff
+      - server
+
+  home:
+    enabled: true  # Allow /g sethome and /g home
+    warmup-seconds: 5  # Seconds to stand still before teleporting (moving or taking damage cancels it)
+    cooldown-seconds: 60  # Seconds between uses of /g home
+
+# Configure how protected group claimed land is.
+claims:
+  allow-explosions: false  # Set to true to allow explosions from tnt/creepers etc. inside group claimed land. false = explosions that would affect claimed land cancel
+  allow-fire-spread: false  # Set to true to allow fire/lava to spread and burn blocks inside group claimed land
+  allow-fluids-in: false  # Set to true to allow fluids to flow into group claims. false = water/lava cannot flow into group claims
+  protect-animals: true  # true = outsiders can't hurt, kill, leash, shear or ride animals, pets and golems inside someone else's claim
+  protect-villagers: true  # true = outsiders can't hurt or kill villagers and wandering traders inside someone else's claim (trading is always allowed)
+
+# PvP settings
+pvp:
+  timer-duration-seconds: 10  # Set to 0 to completely disable combat tagging mechanic
+
+chat:
+  format-enabled: true  # Show [Group] [L] tags in public chat. Set to false if another plugin formats your chat (group/ally chat still work).
+
+tablist:
+  enabled: true  # Show each player's group in the tab player list (format is in messages.yml). Set to false if another plugin (e.g. TAB) manages the player list.
+
+border:
+  duration-seconds: 10  # How long /g border shows claim edges
+
+# Shows claims on BlueMap, squaremap or Dynmap if one of them is installed. Nothing happens if none are.
+webmap:
+  enabled: true
+  show-zones: true  # Also draw safe and neutral zones
+  fill-opacity: 0.3  # 0.0 (clear) to 1.0 (solid)
+
+storage:
+  autosave-seconds: 60  # How often changes are written to groups.yml (also saved on shutdown)
+
+# Only needed if a warning at startup says claims refer to a world that isn't loaded.
+# Map the old world ID from that warning to a world, e.g.:
+#   world-remap:
+#     38cd5060-cffc-4d20-a223-71050c781989: "minecraft:overworld"
+world-remap: {}

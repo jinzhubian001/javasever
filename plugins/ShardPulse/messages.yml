@@ -1,0 +1,49 @@
+# ============================================================================
+#  ⚡ SHARDPULSE — CUSTOMIZABLE LANGUAGE FILE (messages.yml)
+#  Supports full Adventure MiniMessage (<#hex>, <gradient:a:b>, <bold>, etc.)
+#  Reload live anytime in-game using: /shardpulse reload
+# ============================================================================
+
+general:
+  no-permission: "<#ef4444>You lack permission (<white>{permission}</white>)!</#ef4444>"
+  module-disabled: "<#ef4444>The <white>{module}</white> module is currently disabled by an administrator.</#ef4444>"
+  not-enough-money: "<#ef4444>Insufficient funds! You need <white>{amount}</white>.</#ef4444>"
+  not-enough-shards: "<#ef4444>Not enough Shards! You need <white>{amount}</white>.</#ef4444>"
+  passive-shards-earned: "<#a855f7>You earned <bold>+{amount}</bold> for active playtime! Spend them via <#38bdf8>/amethyst</#38bdf8>.</#a855f7>"
+  config-reloaded: "<#22c55e>ShardPulse configuration & messages.yml reloaded successfully!</#22c55e>"
+
+amethyst:
+  seal-broken: "<#a855f7>Amethyst Seal broken!</#a855f7> <gray>Self-Destruct timer started:</gray> <#f59e0b><bold>{duration}</bold></#f59e0b> <dark_gray>({uses} max uses)</dark_gray>"
+  self-destructed: "<#ef4444><bold>💥 SELF-DESTRUCTED!</bold></#ef4444> <gray>Your</gray> {tool} <gray>expired and shattered into Amethyst Shards!</gray>"
+  durability-shattered: "<#ef4444><bold>💥 TOOL SHATTERED!</bold></#ef4444> <gray>Your</gray> {tool} <gray>ran out of durability and shattered into Amethyst Shards!</gray>"
+  warn-actionbar: "<#ef4444><bold>⚠ AMETHYST SELF-DESTRUCTS IN {duration} ({uses} uses left)!</bold></#ef4444>"
+  purchased: "<#22c55e>Purchased </#22c55e>{tool}<#22c55e>!</#22c55e>"
+  sell-axe-empty: "<#f59e0b>No sellable market commodities found inside this container.</#f59e0b>"
+  sell-axe-sold-actionbar: "<#a855f7><bold>✦ SELL AXE</bold></#a855f7> <dark_gray>»</dark_gray> <#22c55e><bold>+{amount}</bold></#22c55e> <gray>({items} items)</gray>"
+  drain-bucket-actionbar: "<#38bdf8><bold>💧 VAPORIZED {blocks} FLUID BLOCKS!</bold></#38bdf8>"
+
+market:
+  flash-rush-broadcast: "<#ec4899><bold>⚡ FLASH MARKET RUSH!</bold></#ec4899> <gray>Sell prices for</gray> {items} <gray>surged to</gray> <#22c55e><bold>{multiplier}x</bold></#22c55e><gray>! View live trends via</gray> <#38bdf8>/market</#38bdf8>"
+  quick-sell-sold: "<#22c55e><bold>SOLD!</bold></#22c55e> <white>{items} items</white> <gray>sold at live market rates for</gray> <#22c55e><bold>{amount}</bold></#22c55e>!"
+  quick-sell-returned: "<#f59e0b>Unsellable items & Shulker Boxes were safely returned to your inventory.</#f59e0b>"
+  commodity-sold: "<#22c55e>Sold {items}x {material} for <bold>{amount}</bold>!</#22c55e>"
+  appraise-cooldown: "<#ef4444>Please wait {seconds}s before scanning another chunk!</#ef4444>"
+  stash-flex-broadcast: "<#a855f7><bold>[💎 VERIFIED STASH]</bold></#a855f7> <white>{player}</white> <gray>appraised a chunk worth</gray> <#22c55e><bold>{amount}</bold></#22c55e> <dark_gray>({containers} containers, {spawners} spawners)</dark_gray>!"
+
+radar:
+  jammer-deployed: "<#ec4899><bold>🛡 SIGNAL JAMMER DEPLOYED!</bold></#ec4899> <gray>Cloaking online with 2h starter fuel. Right-click the Jammer to refuel with Shards!</gray>"
+  jammer-retrieved: "<#f59e0b>Sculk Signal Jammer retrieved.</#f59e0b>"
+  jammer-refueled: "<#22c55e>Refueled Signal Jammer (+{amount})!</#22c55e>"
+  jammer-raid-alert: "<#ef4444><bold>⚠ SIGNAL JAMMER ALERT!</bold></#ef4444> <gray>An incoming Seismic Radar sweep was intercepted and cloaked near your base!</gray>"
+  scan-cold: "<#38bdf8>Seismic Reading:</#38bdf8> <gray>❄ COLD — No uncloaked stash anomalies detected nearby.</gray>"
+  scan-hit: "{badge} <dark_gray>»</dark_gray> <gray>Bearing:</gray> <white><bold>{direction}</bold></white> <dark_gray>|</dark_gray> <gray>Range:</gray> <#a855f7>{range}</#a855f7>"
+
+pvp:
+  bounty-self-error: "<#ef4444>You cannot place a bounty on yourself!</#ef4444>"
+  bounty-min-error: "<#ef4444>Minimum bounty amount is {amount}!</#ef4444>"
+  bounty-placed-broadcast: "<#ef4444><bold>🎯 BLOOD BOUNTY!</bold></#ef4444> <white>{player}</white> <gray>placed</gray> <#22c55e><bold>{amount}</bold></#22c55e> <gray>on</gray> <#f59e0b><bold>{target}</bold></#f59e0b> <dark_gray>(Total: {total})</dark_gray>!"
+  bounty-claimed-broadcast: "<#22c55e><bold>💀 BOUNTY CLAIMED!</bold></#22c55e> <white>{killer}</white> <gray>eliminated</gray> <#ef4444>{victim}</#ef4444> <gray>and claimed</gray> <#22c55e><bold>{amount}</bold></#22c55e>!"
+  bounty-same-ip-blocked: "<#ef4444>Anti-Abuse: Bounties cannot be claimed from an identical IP address!</#ef4444>"
+  bounty-cooldown-blocked: "<#f43f5e>Anti-Abuse: Pair claim cooldown is still active for this target.</#f43f5e>"
+  lootguard-killer-notice: "<#38bdf8>🔒 Loot-Guard Active:</#38bdf8> <white>{victim}'s</white> <gray>drops are locked exclusively to you for</gray> <#22c55e>{seconds}s</#22c55e>!"
+  lootguard-locked-actionbar: "<#ef4444>🔒 PvP Loot locked to <bold>{killer}</bold> ({seconds}s)!</#ef4444>"

@@ -1,0 +1,9 @@
+# GroupsAndClaims data. Edit only while the server is stopped.
+# World names use '#' in place of ':' (minecraft#overworld = minecraft:overworld).
+
+format-version: 2
+groups: []
+pending-invites: {}
+pending-ally-requests: {}
+safe-zones: []
+neutral-zones: []

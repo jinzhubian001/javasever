@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="AuroraCraft - Minecraft 26.3 服务器简介页">
+  <title>AuroraCraft · Minecraft 26.3</title>
+  <link rel="icon" type="image/png" sizes="64x64" href="favicon.png">
+  <link rel="icon" type="image/x-icon" href="favicon.ico">
+  <link rel="apple-touch-icon" href="avatar.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- 背景光晕：营造深色壁纸上的液态玻璃折射感 -->
+  <div class="ambient" aria-hidden="true">
+    <span class="orb orb-a"></span>
+    <span class="orb orb-b"></span>
+    <span class="orb orb-c"></span>
+    <span class="noise"></span>
+  </div>
+
+  <!-- 顶部玻璃导航 -->
+  <header class="nav glass">
+    <a class="brand" href="#top">
+      <img class="brand-avatar" src="avatar.png" alt="AuroraCraft 服务器图标">
+      <span id="brand-name">AuroraCraft</span>
+    </a>
+    <nav class="nav-links">
+      <a href="#overview">概览</a>
+      <a href="#wake">唤醒</a>
+      <a href="#plugins">插件</a>
+      <a href="#join">如何加入</a>
+    </nav>
+    <span class="status-pill"><i></i><span id="status-text">在线 · 公网可访问</span></span>
+  </header>
+
+  <main id="top">
+    <!-- 主视觉 -->
+    <section class="hero glass" id="overview">
+      <div class="hero-top">
+        <span class="chip"><span class="chip-dot"></span> Minecraft <strong>26.3</strong> · Paper</span>
+        <span class="chip chip-quiet">Wilderness Bound</span>
+      </div>
+
+      <!-- 占位：服务器名称，可直接替换下方文字 -->
+      <h1 id="server-name">AuroraCraft</h1>
+      <!-- 占位：一句简短服务器介绍，可直接替换 -->
+      <p class="tagline" id="server-tagline">在这里写下你的一句服务器介绍——一个适合慢慢建造、安心交易、和朋友一起探索荒野的地方。</p>
+
+      <div class="address-card">
+        <div class="address-info">
+          <span class="label">服务器地址 / SERVER IP</span>
+          <!-- 地址由 natnps 国内固定隧道提供，页面加载后自动填入最新值 -->
+          <code id="server-address">正在获取实时地址…</code>
+          <span class="address-note" id="address-note">公网地址由 natnps 国内节点提供（固定地址）；若域名无法解析，请用下方状态面板显示的 IP 直连地址</span>
+        </div>
+        <button id="copy-btn" type="button" aria-label="复制服务器地址">复制地址</button>
+      </div>
+
+      <div class="meta-row">
+        <div class="meta">
+          <span class="label">游戏版本</span>
+          <strong>26.3</strong>
+        </div>
+        <div class="meta">
+          <span class="label">服务端核心</span>
+          <strong>Paper #249</strong>
+        </div>
+        <div class="meta">
+          <span class="label">公网端口</span>
+          <strong id="server-port">动态</strong>
+        </div>
+        <div class="meta">
+          <span class="label">验证模式</span>
+          <strong>离线（测试）</strong>
+        </div>
+      </div>
+    </section>
+
+    <!-- 唤醒控制台：检测沙箱/服务端/隧道状态，一键拉起 -->
+    <section class="section" id="wake">
+      <div class="section-head">
+        <div>
+          <h2>服务器状态 &amp; 唤醒</h2>
+          <p>沙箱休眠后服务端会暂停；打开本页或点击按钮即可唤醒并自动恢复。隧道每 60 分钟自动续期，地址会更新，加入前请复制上方最新地址。</p>
+        </div>
+        <span class="section-badge glass">WAKE CONTROL</span>
+      </div>
+
+      <div class="wake-panel glass">
+        <div class="wake-left">
+          <div class="wake-state" id="wake-state" data-state="checking">
+            <span class="wake-dot"></span>
+            <span class="wake-state-text" id="wake-state-text">正在检测服务器状态…</span>
+          </div>
+          <ul class="wake-checks">
+            <li><span class="check-mark" id="chk-sandbox">○</span> 沙箱 / 网页服务</li>
+            <li><span class="check-mark" id="chk-mc">○</span> Paper 26.3 服务端</li>
+            <li><span class="check-mark" id="chk-tunnel">○</span> 公网隧道（natnps · 国内节点）</li>
+          </ul>
+          <p class="wake-hint" id="wake-hint">页面加载时会自动检查一次；若显示休眠，点右侧按钮唤醒。</p>
+        </div>
+
+        <div class="wake-right">
+          <button type="button" class="wake-btn" id="wake-btn">
+            <span class="wake-btn-glyph">⏻</span>
+            <span id="wake-btn-text">唤醒沙箱 / 启动服务器</span>
+          </button>
+          <button type="button" class="wake-btn ghost" id="refresh-btn">刷新状态</button>
+          <p class="wake-meta">上次检测：<span id="wake-checked">—</span></p>
+        </div>
+
+        <div class="wake-log" id="wake-log" hidden><pre id="wake-log-text"></pre></div>
+      </div>
+    </section>
+
+    <!-- 插件列表：由 plugins-data.js 动态渲染 -->
+    <section class="section" id="plugins">
+      <div class="section-head">
+        <div>
+          <h2>已安装插件</h2>
+          <p>共 <span id="plugin-count">—</span> 个插件 · 均已通过 26.3 启动加载验证</p>
+        </div>
+        <span class="section-badge glass">PLUGIN LIST</span>
+      </div>
+      <div class="plugin-grid" id="plugin-grid"></div>
+    </section>
+
+    <!-- 加入说明 -->
+    <section class="join glass" id="join">
+      <div class="join-icon">↗</div>
+      <div class="join-text">
+        <h2>开始游玩</h2>
+        <p>启动器选择 <strong>Minecraft Java 26.3</strong> → 多人游戏 → 添加服务器 → 粘贴上方公网地址即可加入。当前地址由 TCP 隧道提供，隧道保持运行期间有效；服务器为离线模式，正式开放前请配置白名单。</p>
+      </div>
+      <a class="join-btn" href="#overview">查看地址</a>
+    </section>
+  </main>
+
+  <footer>
+    <span>© 2026 <span class="footer-name">AuroraCraft</span> · 由 Paper 26.3 驱动</span>
+    <span>Liquid Glass UI · 纯 HTML / CSS / JS</span>
+  </footer>
+
+  <script src="plugins-data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,250 @@
+# GroupsAndClaims messages
+#
+# Colors use & codes: &0-&9 &a-&f, &l bold, &o italic, &n underline, &r reset.
+# Words in {braces} are filled in by the plugin. Set a message to '' to stop it being sent.
+# Missing messages fall back to the built-in defaults, so you only need to keep the ones you change.
+# Run /g reload after editing.
+
+general:
+  players-only: '&cOnly players can use this command.'
+  no-permission: '&cYou do not have permission to do that.'
+  unknown-command: '&cUnknown subcommand. Use /g help.'
+  usage: '&cUsage: {usage}'
+  not-in-group: '&cYou are not in a group.'
+  leader-only: '&cOnly the group leader can do that.'
+  leader-or-moderator-only: '&cYou must be the leader or a moderator to do that.'
+  group-not-found: '&cGroup not found.'
+  player-not-online: '&cThat player is not online.'
+
+name:
+  too-short: '&cGroup name must be at least {min} characters long.'
+  too-long: '&cGroup name cannot exceed {max} characters.'
+  invalid-characters: '&cGroup names can only use letters, numbers and underscores.'
+  blacklisted: '&cThat group name is not allowed.'
+
+group:
+  created: '&aGroup {group} created.'
+  created-broadcast: '&e{player} has created the group: {group}'
+  already-in-group: '&cYou are already in a group.'
+  name-taken: '&cA group with that name already exists.'
+  renamed: '&aGroup renamed to {group}.'
+  renamed-broadcast: '&e{player} has renamed their group from {old} to {group}'
+  target-already-in-group: '&cThat player is already in a group.'
+  invited-you: '&aYou have been invited to {group}. Use /g accept {group}'
+  invite-sent: '&aInvited {player}.'
+  no-invite-for-player: '&cNo pending invite for that player.'
+  invite-revoked: '&aRevoked the invite for {player}.'
+  your-invite-revoked: '&cYour invite to {group} has been revoked.'
+  no-invite-from-group: '&cNo pending invite from that group.'
+  joined: '&aJoined {group}.'
+  member-joined: '&a{player} joined the group.'
+  player-not-in-group: '&cThat player is not in your group.'
+  kicked: '&aKicked {player}.'
+  you-were-kicked: '&cYou have been kicked from {group}.'
+  already-moderator: '&cThat player is already a moderator.'
+  promoted: '&a{player} has been promoted to moderator.'
+  you-were-promoted: '&aYou have been promoted to moderator in {group}.'
+  not-a-moderator: '&cThat player is not a moderator in your group.'
+  demoted: '&a{player} has been demoted to member.'
+  you-were-demoted: '&cYou have been demoted to member in {group}.'
+  transferred: '&aLeadership transferred to {player}.'
+  you-are-leader: '&aYou are now the leader of {group}.'
+  transferred-broadcast: '&e{player} has transferred leadership of {group} to {target}.'
+  leader-cannot-leave: '&cLeaders cannot leave. Use /g delete or /g transfer instead.'
+  left: '&aYou have left {group}.'
+  member-left: '&e{player} left the group.'
+  deleted: '&aGroup deleted.'
+  deleted-broadcast: '&e{player} has destroyed their group: {group}'
+
+ally:
+  cannot-ally-self: '&cYou cannot ally your own group.'
+  already-allied: '&cAlready allied with {group}.'
+  request-sent: '&aAlliance request sent to {group}.'
+  request-received: '&a{group} has requested an alliance. Use /g acceptally {group}'
+  no-request: '&cNo pending alliance request from {group}.'
+  accepted: '&aAlliance formed with {group}.'
+  your-request-accepted: '&a{group} has accepted your alliance request.'
+  denied: '&aAlliance request from {group} denied.'
+  not-allied: '&cNot allied with {group}.'
+  removed: '&aRemoved alliance with {group}.'
+  they-removed: '&c{group} has ended the alliance.'
+  lock-access-revoked: '&cYour access to locks in {group}''s claims has been revoked because the alliance ended.'
+  perm-status: '&eAllies can: &f{permissions}'
+  perm-on: '&aAllies can now use: {permission}.'
+  perm-off: '&aAllies can no longer use: {permission}.'
+
+claim:
+  in-combat: '&cYou cannot claim chunks while in combat.'
+  already-claimed: '&cThis chunk is already claimed.'
+  in-safe-zone: '&cYou cannot claim in a safe zone.'
+  in-neutral-zone: '&cYou cannot claim in a neutral zone.'
+  limit-reached: '&cYour group has reached its claim limit.'
+  claimed: '&aChunk claimed. &7({used}/{max})'
+  not-yours: '&cThis is not your group''s chunk.'
+  unclaimed: '&aChunk unclaimed.'
+
+color:
+  invalid: '&cInvalid color. Use one of: {colors}'
+  set: '&aGroup color set to {color}.'
+  set-for-group: '&a{group}''s color set to {color}.'
+
+map:
+  title: '&6Claim Map'
+  enabled: '&aMap enabled.'
+  disabled: '&cMap disabled.'
+
+border:
+  shown: '&aShowing claim borders nearby. Use /g border again to hide them.'
+  hidden: '&cClaim borders hidden.'
+
+# Action bar text when walking into a different area. {color} is the map color for that area.
+zone:
+  safe: '{color}Entering Safe Zone'
+  safe-in-combat: '{color}Entering Safe Zone (In Combat)'
+  neutral: '{color}Entering Neutral Zone'
+  wilderness: '{color}Entering Wilderness'
+  claimed: '{color}Entering {group}''s land'
+
+info:
+  name: '&eGroup Name: '
+  claims: '&eGroup Claims: &f{used} / {max}'
+  members: '&eGroup Members: '
+  allies: '&eGroup Allies: '
+  ally-permissions: '&eAllies Can Use: &f{permissions}'
+  home: '&eGroup Home: &f{home}'
+  home-set: 'Set'
+  home-not-set: 'Not set'
+  created: '&eGroup Created: &f{date}'
+  next-growth: '&eNext Claim Growth: &f{date}'
+  none: '&fNone'
+
+home:
+  disabled: '&cGroup homes are turned off on this server.'
+  must-be-in-claim: '&cYou must stand in your group''s land to set the home.'
+  set: '&aGroup home set.'
+  deleted: '&aGroup home removed.'
+  not-set: '&cYour group has no home. A leader or moderator can set one with /g sethome.'
+  in-combat: '&cYou cannot teleport home while in combat.'
+  already-teleporting: '&cYou are already teleporting.'
+  cooldown: '&cYou can use /g home again in {seconds}s.'
+  warmup: '&eTeleporting home in {seconds}s. Don''t move or take damage...'
+  cancelled-moved: '&cTeleport cancelled because you moved.'
+  cancelled-damaged: '&cTeleport cancelled because you took damage.'
+  teleported: '&aWelcome home.'
+  world-missing: '&cThe home''s world isn''t loaded right now.'
+
+chat:
+  # The message itself is added after these.
+  group-format: '&a[Group] &f{player}&7: &f'
+  ally-format: '&d[Ally] &f{player}&7: &f'
+  now-group: '&aYou are now talking in group chat. Use /g chat again to go back to public chat.'
+  now-ally: '&dYou are now talking in ally chat. Use /g allychat again to go back to public chat.'
+  now-public: '&eYou are now talking in public chat.'
+
+# Player names in the tab list. {color} is the group's color, {role} is L, M or G.
+tablist:
+  format: '&7[{color}{group}&7] &f{player}'
+  no-group: '&f{player}'
+
+lock:
+  look-at-lockable: '&cYou must be looking at a lockable block (container, door, etc.).'
+  only-own-claims: '&cYou can only manage locks on your group''s claims.'
+  already-locked: '&cThis block is already locked.'
+  limit-reached: '&cYour group has reached the maximum locks in this chunk ({max}).'
+  locked: '&aBlock locked.'
+  not-locked: '&cThis block is not locked.'
+  no-seniority: '&cYou do not have permission to unlock this (seniority required).'
+  unlocked: '&aBlock unlocked.'
+  not-claimed: '&cThis chunk is not claimed by any group.'
+  info-owner: '&eLock Owner: '
+  info-allowed: '&eAllowed: &f{players}'
+  owner-only: '&cOnly the lock''s owner can change who can use it.'
+  add-group-or-ally-only: '&cYou can only add players from your group or allied groups.'
+  cannot-add-self: '&cYou cannot add yourself to your own lock.'
+  already-added: '&cThat player is already added to this lock.'
+  added: '&a{player} added to the lock.'
+  not-added: '&cThat player is not added to this lock.'
+  removed: '&a{player} removed from the lock.'
+  # Shown when someone opens a locked block they have access to. {role} is L, M or G.
+  locked-by: '&eLocked by: [{role}] {player}'
+  is-locked: '&cThis is locked.'
+  removed-on-break: '&eLock removed from broken block.'
+  door-support-locked: '&cThat block holds up a locked door.'
+  cannot-attach-chest: '&cYou can''t attach a chest to a locked chest you don''t own.'
+
+protection:
+  cannot-break: '&cYou cannot break that in this territory.'
+  cannot-place: '&cYou cannot place that in this territory.'
+  cannot-take: '&cYou cannot take that in this territory.'
+  cannot-interact: '&cYou cannot interact with that in this territory!'
+  cannot-break-protected: '&cYou cannot break protected blocks in allied territory.'
+  cannot-ignite: '&cYou cannot light fires in this territory.'
+  cannot-hurt-animal: '&cYou cannot hurt animals in this territory.'
+
+combat:
+  bossbar: '&cIn Combat (Do not log out): {seconds}s'
+  expired: '&aYour combat timer has expired. You can now safely log out.'
+  no-pvp-safe-zone: '&cYou cannot PvP in the spawn zone.'
+  no-pvp-friendly: '&cYou cannot PvP group members or allies.'
+  logged-out-killed-by: '&c{player} was killed by {killer} for logging out during combat.'
+  logged-out: '&c{player} was killed for logging out during combat.'
+
+inactivity:
+  kicked: '&cYou have been removed from {group} due to inactivity.'
+  new-leader: '&e{player} is now the leader of {group} because the previous leader was inactive.'
+  group-deleted: '&eGroup {group} has been deleted due to inactivity.'
+
+admin:
+  reloaded: '&aConfiguration and messages reloaded.'
+  zone-on-claim: '&cThis chunk is claimed by {group}. Unclaim it first with /g admin unclaim.'
+  zone-added: '&aChunk set as a {type} zone.'
+  zone-already: '&cThis chunk is already a {type} zone.'
+  zone-removed: '&aChunk removed from the {type} zone.'
+  zone-not-here: '&cThis chunk is not a {type} zone.'
+  group-deleted: '&aDeleted group {group}.'
+  your-group-deleted: '&cYour group {group} was deleted by an admin.'
+  not-claimed: '&cThis chunk is not claimed.'
+  unclaimed: '&aUnclaimed this chunk from {group}.'
+  bypass-on: '&aBypass ON: claim protection and locks no longer apply to you.'
+  bypass-off: '&cBypass OFF.'
+
+help:
+  player:
+    - '&6--- Groups and Claims ---'
+    - '&e/g create <name> &7- Create a group'
+    - '&e/g accept <group> &7- Accept an invite'
+    - '&e/g leave &7- Leave your group'
+    - '&e/g info [group] &7- Show group information'
+    - '&e/g map &7- Toggle the claim map'
+    - '&e/g border &7- Show claim borders nearby'
+    - '&e/g home &7- Teleport to your group''s home'
+    - '&e/g chat [message] &7- Group chat (toggle, or send one message)'
+    - '&e/g allychat [message] &7- Chat with your group and allies'
+    - '&e/g lock &7/ &e/g unlock &7- Lock or unlock what you''re looking at'
+    - '&e/g lockinfo &7- See who owns a lock'
+    - '&e/g lockadd <player> &7/ &e/g lockremove <player> &7- Share your lock'
+  staff:
+    - '&e/g invite <player> &7/ &e/g uninvite <player>'
+    - '&e/g claim &7/ &e/g unclaim &7- Claim or unclaim this chunk'
+    - '&e/g sethome &7/ &e/g delhome &7- Set or remove the group home'
+  leader:
+    - '&e/g rename <name> &7- Rename the group'
+    - '&e/g kick <player> &7/ &e/g promote <player> &7/ &e/g demote <player>'
+    - '&e/g transfer <player> &7- Make someone else leader'
+    - '&e/g delete &7- Delete the group'
+    - '&e/g setcolor <color> &7- Set your group''s color'
+    - '&e/g allyrequest <group> &7/ &e/g acceptally <group> &7/ &e/g denyally <group> &7/ &e/g unally <group>'
+    - '&e/g allyperm <doors|containers|build> <on|off> &7- What allies may do in your land'
+  admin:
+    - '&c--- Admin ---'
+    - '&e/g setsafezone &7/ &e/g removesafezone'
+    - '&e/g setneutralzone &7/ &e/g removeneutralzone'
+    - '&e/g setgroupcolor <group> <color>'
+    - '&e/g admin delete <group> &7- Delete any group'
+    - '&e/g admin unclaim &7- Unclaim this chunk from any group'
+    - '&e/g admin bypass &7- Ignore claim protection and locks'
+    - '&e/g reload &7- Reload config.yml and messages.yml'
+  admin-subcommands:
+    - '&e/g admin delete <group> &7- Delete any group'
+    - '&e/g admin unclaim &7- Unclaim the chunk you are standing in'
+    - '&e/g admin bypass &7- Toggle ignoring claim protection and locks'

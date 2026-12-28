@@ -1,0 +1,40 @@
+# 运行时自动生成（启动后由 Paper 重建）
+cache/
+libraries/
+versions/
+.paper/
+__pycache__/
+*.pyc
+world/
+world_nether/
+world_the_end/
+banned-ips.json
+banned-players.json
+ops.json
+usercache.json
+whitelist.json
+config/
+logs/*
+!logs/tunnel-address.txt
+!logs/tunnel-ip.txt
+
+# 已废弃的隧道验证工具与脚本（最终方案见 natnps-daemon.sh / wake.sh）
+acw.js
+cloudflared
+npc_dl.bin
+npc_page.html
+resp2.bin
+playit-agent
+playit-cli
+zrok2
+zrok.tar.gz
+start-tunnel.sh
+tunnel-daemon.py
+tunnel-keeper.sh
+tunnel.exp
+plugins-rejected/
+
+# 运行时临时分析文件
+plugins/spark/tmp/
+*.jfr.tmp
+*.tmp

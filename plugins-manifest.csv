@@ -1,0 +1,27 @@
+﻿插件名称,版本,用途,26.3 兼容性,来源链接,JAR 文件
+AreaForge,1.0,区域保存 / 恢复,26.3 已验证,https://modrinth.com/plugin/areaforge,AreaForge.jar
+AxTrade,1.28.2,玩家交易（/trade）,26.3 已验证,https://hangar.papermc.io/Artillex-Studios/AxTrade,AxTrade-1.28.2.jar
+ChestSort,0.6.0,箱子自动整理,26.3 已验证,https://hangar.papermc.io/UrAvgCode/chestsort,ChestSort.jar
+Chunky,1.5.66,预生成区块,26.3 已验证,https://hangar.papermc.io/pop4959/Chunky,Chunky.jar
+ClearLag,1.3.0-RELEASE,定时清理掉落物,26.3 已验证,https://hangar.papermc.io/LucasTHCR/ClearLAGGG,ClearLag.jar
+CoreProtect,24.1,方块记录 / 防熊 / 回滚,通用 API 兼容,https://hangar.papermc.io/CORE/CoreProtect,CoreProtect.jar
+DiscordSRV,1.30.5,游戏内聊天同步 Discord,26.3 已验证,https://modrinth.com/plugin/discordsrv,DiscordSRV.jar
+EssentialsX,2.22.1-dev+28-f8724e2,基础指令 / 家 / 传送 / 经济,26.3 开发版,https://essentialsx.net/downloads.html,EssentialsX.jar
+GravesX,2026.4.9.2,死亡墓碑 / 防捡尸纠纷,26.3 已验证,https://hangar.papermc.io/Legoman99573/GravesX,GravesX.jar
+LuckPerms,5.5.91,权限管理,26.3 已验证,https://luckperms.net/download,LuckPerms-Bukkit-5.5.91.jar
+Maintenance,5.1.1,维护模式,26.3 已验证,https://hangar.papermc.io/kennytv/Maintenance,Maintenance.jar
+MiniMOTD,2.2.5,服务器列表 MOTD 美化,26.3 已验证,https://hangar.papermc.io/jmp/MiniMOTD,MiniMOTD.jar
+Multiverse-Core,5.8.2,多世界管理,26.3 已验证,https://hangar.papermc.io/Multiverse/Multiverse-Core,Multiverse-Core.jar
+MyWolfs,1.3.1,狼伙伴升级（RPG）,26.3 已验证,https://hangar.papermc.io/dinization/MyWolfs,MyWolfs.jar
+PlaceholderAPI,2.12.3,占位符,26.3 已验证,https://modrinth.com/plugin/placeholderapi,PlaceholderAPI-2.12.3.jar
+ProtocolLib,5.5.0-SNAPSHOT,协议层依赖库,26.3 开发版,https://github.com/dmulloy2/ProtocolLib,ProtocolLib.jar
+ShardPulse,1.2.0,动态市场 + 赏金,26.3 已验证,https://hangar.papermc.io/AdityaX1/ShardPulse,ShardPulse.jar
+Simple Groups and Claims,2.0,圈地 / 锁箱 / 联盟 / PVP 控制（26.3 原生）,26.3 已验证,https://hangar.papermc.io/Simbiosis/SimpleGroupsAndClaims,SimpleGroupsAndClaims-2.0.jar
+SimpleWhitelist,2.1.0,轻量白名单,26.3 已验证,https://modrinth.com/plugin/simplewhitelist,SimpleWhitelist.jar
+SkinsRestorer,15.12.6,皮肤修复,26.3 已验证,https://modrinth.com/plugin/skinsrestorer,SkinsRestorer.jar
+TAB,6.2.1,玩家列表显示,26.3 已验证,https://github.com/NEZNAMY/TAB/releases/tag/6.2.1,TAB.v6.2.1.jar
+VaultUnlocked,2.20.3,经济 / 权限桥接（1.7.4 fork）,1.7.4 fork 兼容,https://modrinth.com/plugin/vaultunlocked,VaultUnlocked.jar
+ViaBackwards,5.12.3-SNAPSHOT,低版本客户端接入,26.3 开发版,https://hangar.papermc.io/ViaVersion/ViaBackwards,ViaBackwards.jar
+ViaVersion,5.12.2,跨版本支持,26.3 已验证,https://hangar.papermc.io/ViaVersion/ViaVersion,ViaVersion-5.12.2.jar
+WorldEdit,7.4.6+7648-00664b0,建筑编辑,26.3 已验证,https://hangar.papermc.io/EngineHub/WorldEdit,worldedit-bukkit-7.4.6.jar
+WorldGuard,7.0.21+2424-da30a99,区域保护,26.3 已验证,https://modrinth.com/plugin/worldguard,worldguard-bukkit-7.0.21.jar

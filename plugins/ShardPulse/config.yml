@@ -1,0 +1,197 @@
+# ============================================================================
+#  ⚡ SHARDPULSE v1.2.0 — NEXT-GEN HARDCORE ECONOMY & RAID SUITE
+#  Compatible with Paper, Purpur, & Folia 1.21.1 through 26.3 (Java 21 & 25)
+# ============================================================================
+
+general:
+  prefix: "<gradient:#a855f7:#38bdf8><bold>ꜱʜᴀʀᴅᴘᴜʟꜱᴇ</bold></gradient> <dark_gray>»</dark_gray> "
+  use-small-caps: true
+  currency-symbol: "$"
+  shard-symbol: "✦"
+  starting-fallback-money: 1000.0
+  starting-shards: 25
+  passive-shards-interval-minutes: 10
+  passive-shards-amount: 5
+  pvp-kill-shards-reward: 10
+
+# Storage Engine: YAML (zero-setup default), SQLITE (local database), or MYSQL (cross-server Velocity sync!)
+# Switching from YAML -> SQLITE or MYSQL automatically migrates existing player balances & stats!
+storage:
+  type: "YAML"
+  mysql:
+    host: "127.0.0.1"
+    port: 3306
+    database: "shardpulse"
+    username: "root"
+    password: "password"
+    use-ssl: false
+
+# Non-blocking Hangar PaperMC update notifier (leave hangar-project blank to skip)
+update-checker:
+  enabled: true
+  hangar-project: ""
+  notify-ops-on-join: true
+
+# Async High-Value Transaction & Anti-Dupe Audit Logger (plugins/ShardPulse/logs/economy-audit.log)
+audit-log:
+  enabled: true
+  min-money-threshold: 10000.0
+
+# Live module toggles (can also be hot-toggled in-game via /shardpulse admin!)
+modules:
+  amethyst-arsenal: true
+  market-pulse: true
+  buy-orders: true
+  stash-radar: true
+  pvp-lootguard: true
+  amethyst-rift: true
+
+# ============================================================================
+# 1. AMETHYST ARSENAL (Zero-Bobbing Unsealed Power Tools + Live Durability Bar)
+# ============================================================================
+amethyst-arsenal:
+  default-duration-seconds: 86400
+  warn-under-seconds: 300
+  hold-actionbar-hud: true
+  sell-axe-nested-shulkers: true
+  sell-axe-multiplier: 1.15
+  tree-chopper-max-logs: 64
+  sponge-bucket-cooldown-seconds: 4
+  max-uses:
+    SELL_AXE: 500
+    DRILL: 1500
+    EXCAVATOR: 1500
+    TREE_CHOPPER: 1200
+    SPONGE_BUCKET: 400
+  shop-prices-shards:
+    SELL_AXE: 150
+    DRILL: 120
+    EXCAVATOR: 90
+    TREE_CHOPPER: 90
+    SPONGE_BUCKET: 110
+
+# ============================================================================
+# 2. UNSEALED SELL MULTIPLIER BOOSTERS & /shardpulse tip (EULA-Friendly!)
+# ============================================================================
+boosters:
+  personal-multiplier: 1.50
+  personal-duration-seconds: 1800
+  personal-shard-price: 175
+  global-multiplier: 2.00
+  global-duration-seconds: 900
+  global-shard-price: 450
+  max-combined-multiplier: 3.50
+  tip-sponsor-reward-money: 500.0
+  tip-sender-reward-shards: 2
+
+# ============================================================================
+# 3. ESCROW BUY-ORDER CONTRACTS (/orders)
+# ============================================================================
+buy-orders:
+  max-active-per-player: 7
+  max-items-per-order: 25000
+  min-unit-price: 0.50
+  listing-fee-percent: 2.0
+
+# ============================================================================
+# 4. LIVE MARKET PULSE & STASH APPRAISER (/market, /appraise)
+# ============================================================================
+market-pulse:
+  min-multiplier: 0.60
+  max-multiplier: 1.65
+  volume-sensitivity: 2500.0
+  recovery-interval-minutes: 15
+  flash-rush-interval-minutes: 30
+  flash-rush-multiplier: 2.00
+  appraise-cooldown-seconds: 20
+  appraise-cost-money: 250.0
+  spawner-estimated-worth: 250000.0
+  base-worth:
+    CACTUS: 4.5
+    SUGAR_CANE: 5.0
+    BAMBOO: 1.5
+    PUMPKIN: 6.0
+    MELON_SLICE: 2.0
+    WHEAT: 4.0
+    CARROT: 3.5
+    POTATO: 3.5
+    NETHER_WART: 7.5
+    CHORUS_FRUIT: 9.0
+    ROTTEN_FLESH: 3.0
+    BONE: 5.5
+    GUNPOWDER: 14.0
+    STRING: 5.0
+    ENDER_PEARL: 18.0
+    BLAZE_ROD: 24.0
+    MAGMA_CREAM: 16.0
+    SLIME_BALL: 15.0
+    PRISMARINE_SHARD: 12.0
+    PRISMARINE_CRYSTALS: 16.0
+    IRON_INGOT: 22.0
+    GOLD_INGOT: 28.0
+    COPPER_INGOT: 8.0
+    REDSTONE: 6.0
+    LAPIS_LAZULI: 7.0
+    DIAMOND: 125.0
+    EMERALD: 45.0
+    AMETHYST_SHARD: 20.0
+    QUARTZ: 10.0
+    ANCIENT_DEBRIS: 650.0
+    NETHERITE_INGOT: 2800.0
+    TOTEM_OF_UNDYING: 450.0
+    SHULKER_SHELL: 180.0
+
+# ============================================================================
+# 5. SEISMIC RADAR vs. DECOY ECHO BEACON vs. SCULK SIGNAL JAMMER (/radar)
+# ============================================================================
+stash-radar:
+  resonator-shard-price: 35
+  resonator-charges: 5
+  resonator-cooldown-seconds: 12
+  scan-chunk-radius: 5
+  decoy-shard-price: 75
+  decoy-duration-hours: 24
+  jammer-shard-price: 200
+  jammer-chunk-radius: 3
+  jammer-minutes-per-shard: 30
+  jammer-max-hours: 168
+
+# ============================================================================
+# 6. BLOOD BOUNTY, STAMPED TROPHY SKULLS & 15s PVP LOOT-GUARD (/bounty)
+# ============================================================================
+pvp-lootguard:
+  loot-lock-seconds: 15
+  block-hopper-steal: true
+  drop-trophy-skull: true
+  bounty-min-amount: 1000.0
+  bounty-tax-percent: 8.0
+  bounty-same-ip-block: true
+  bounty-pair-cooldown-minutes: 30
+
+# ============================================================================
+# 7. AMETHYST RIFT WORLD PVP SUPPLY DROPS (/rift)
+# ============================================================================
+amethyst-rift:
+  interval-minutes: 90
+  world: "world"
+  random-radius: 1200
+  lock-countdown-seconds: 180
+  despawn-after-minutes: 20
+  reward-shards: 150
+
+# ============================================================================
+# 8. DISCORD WEBHOOK ALERTS (Async Non-Blocking Rich Embeds)
+# ============================================================================
+discord-webhook:
+  enabled: false
+  url: "https://discord.com/api/webhooks/YOUR_ID/YOUR_TOKEN"
+  bot-username: "ShardPulse Live Feed"
+  server-label: "SMP Network"
+  events:
+    flash-market-rush: true
+    bounty-placed: true
+    bounty-placed-min-amount: 5000.0
+    bounty-claimed: true
+    verified-stash-flex: true
+    stash-flex-min-worth: 50000.0
+    amethyst-rift: true
